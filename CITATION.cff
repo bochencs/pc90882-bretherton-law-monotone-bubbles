@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "PC-90882: Bretherton's Law for Monotone Bubbles"
+message: "If you use this proof or accompanying notes, please cite this repository."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+repository-code: "https://github.com/bochencs/pc90882-bretherton-law-monotone-bubbles"
+date-released: "2026-12-27"
